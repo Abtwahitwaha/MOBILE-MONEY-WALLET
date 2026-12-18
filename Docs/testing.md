@@ -7,7 +7,7 @@ BY NALWANGA SHADIA
 |---|---|
 | Backend | FastAPI on the backend lead's PC, MySQL 8, port 8000 |
 | Phones | Android phones with the release APK, on the same Wi-Fi or hotspot as the PC |
-| Date tested | ____ November 2026 |
+| Date tested | 20 November 2026 |
 
 ## 1. Automated API tests (backend)
 Run in `backend/` with the virtual environment active: `pytest -v` (uses a temporary SQLite file, never the MySQL data).
